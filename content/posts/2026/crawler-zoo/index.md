@@ -29,7 +29,7 @@ If only there was a way to catch unreasonable visitors in the act and have a lit
 
 ## The Crawler Zoo
 
-I have no idea how I stumbled onto [The Crawler Zoo](https://crawlerzoo.com/about), but I did and the fact that someone set this up is *awesome*. There's a lot of interesting information on the site, but the basic premise behind it is on the About page:
+I have no idea how I stumbled onto [The Crawler Zoo](https://crawlerzoo.com/about), but I did and the fact that someone set this up is *awesome*. There's a lot of interesting info and tools on the site (like the [Robots.txt generator](https://crawlerzoo.com/robots-txt-generator)), but the basic premise behind it is on the About page:
 
 > Our robots.txt forbids one path, `/trap/`. Every page links to it in a way no person can see or click. Anything that turns up there read the sign, or should have, and came in anyway.
 
