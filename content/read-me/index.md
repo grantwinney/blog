@@ -2,7 +2,7 @@
 title: Readme
 slug: read-me
 summary:
-featureImageAttr: Photo by <a href="https://unsplash.com/@blazphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Blaz Photo</a> on <a href="https://unsplash.com/photos/person-holding-book-sitting-on-brown-surface-zMRLZh40kms?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+featureImageAttr: Photo by <a href="https://unsplash.com/@tobiastu?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Tobias Tullius</a> on <a href="https://unsplash.com/photos/black-and-white-rectangular-frame-4dKy7d3lkKM?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 draft: false
 date: 2020-02-12T18:10:41Z
 lastmod:
@@ -19,7 +19,7 @@ My policy on privacy? It's good! So in the interest of full disclosure:
 
 - I use privacy-friendly, analytics-and-tracking-free [Hyvor Talk](https://talk.hyvor.com/privacy) for comments.
 - I partner with privacy-friendly [EthicalAds](https://www.ethicalads.io/privacy-policy/), who adheres to the [Acceptable Ads Standard](https://acceptableads.com/standard/).
-- I ***don't*** feed the Google Analytics beast.
+- I don't feed the Google Analytics beast.
 - I may (rarely) include affiliate links for products or services I find useful and want to share. They don't increase your cost, but using them helps me out. TIA.
 
 ## License / Fair-Use
