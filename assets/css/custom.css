@@ -87,6 +87,18 @@ div.feature-image-attribution {
     opacity: 80%;
 }
 
+figcaption {
+    color: gray !important;
+    font-size: small;
+    font-style: italic;
+    text-align: center;
+}
+
+figcaption a {
+    font-weight: normal;
+    color: gray !important;
+}
+
 
 /**************************
     Footer
