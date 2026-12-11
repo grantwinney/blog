@@ -47,7 +47,7 @@ showScrollToTop = true
 
 [homepage]
 layout = "background"
-homepageImage = "images/homepagebkgd.webp"
+homepageImage = "images/homepagexmas.webp"
 showRecent = true
 showRecentItems = 9
 showMoreLink = true
