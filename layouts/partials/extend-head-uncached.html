@@ -5,3 +5,13 @@
 {{ range .Resources.Match "*.js" }}
   <script>{{ .Content | safeJS }}</script>
 {{ end }}
+
+{{ if .IsHome }}
+    {{ $js := resources.Get "scripts/snow.js" | minify | fingerprint }}
+
+    <script
+        src="{{ $js.RelPermalink }}"
+        integrity="{{ $js.Data.Integrity }}"
+        defer>
+    </script>
+{{ end }}
