@@ -39,14 +39,14 @@
             width: 100%;
             height: 100%;
             pointer-events: none;
-            z-index: 999999;
+            z-index: -1;
         }
     `;
     document.head.appendChild(styleSheet);
 
     // Configuration options
     const config = {
-        snowflakes: ['❄', '❅', '❆'],      // Snowflake characters
+        snowflakes: ['❄', '❅', '❆', '❄️'],      // Snowflake characters
         density: 50,                        // Maximum number of snowflakes
         interval: 200,                      // Interval between snowflake creation (ms)
         minSize: 0.8,                      // Minimum snowflake size
